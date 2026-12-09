@@ -119,7 +119,6 @@ Possible next steps: county-level data (≈3,100 units), using ACS margins of er
 This started as a team project for the *Data Exploration* course at AGH University of Krakow (2026), by Wojciech Niemiec, Tomasz Firganek and Patrycja Markiewicz.
 
 My part in the course project:
-- data acquisition from the Census
 - building the PCA and clustering models
 - final report.
 
